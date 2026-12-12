@@ -4,6 +4,14 @@
 
 実案件のソースコードは非公開のため、実績紹介用に、キオスク型アプリの基本動作を小さく再現したサンプルを公開しています。
 
+> **このサンプルで対応できる依頼の例**
+> - 業務用端末向けに表示画面・操作を制限するキオスク型アプリの開発
+> - 店舗・現場で使う業務用ツールの開発とスポット改修
+> - 管理者PIN・自動復帰など、現場で誤操作を防ぐ仕組みづくり
+>
+> 副業で業務自動化・Webアプリ・Bot開発のご依頼を受けています（夜間中心・週20〜30時間、連絡はチャット中心）。
+> プロフィールと他の実績サンプル: [kaito2oo5](https://github.com/kaito2oo5) ／ [automation-samples](https://github.com/kaito2oo5/automation-samples) ／ [disaster-alert-sample](https://github.com/kaito2oo5/disaster-alert-sample) ／ [linkcare-sample](https://github.com/kaito2oo5/linkcare-sample)
+
 ## 実案件について
 
 2023〜2024年に、業務用Android端末（POSレジ・業務用スマートフォン）向けのキオスク型アプリを Python で開発しました。端末のUIや表示できるページを制限し、業務に必要な画面だけを使えるようにするアプリです。単発の開発案件として納品し、その後もアップデート等のスポット対応を行っています。
